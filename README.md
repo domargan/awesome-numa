@@ -27,6 +27,7 @@ To add, remove or change things on the list:
 - [golang-numa](https://github.com/lrita/numa) - A golang utility library for NUMA-aware code
 - [NumaAllocator](https://github.com/ReidAtcheson/numaallocator) - A simple C++ header NUMA memory allocator
 - [numanji](https://github.com/bastion-rs/numanji) - A rustlang Local-affinity first NUMA-aware allocator with optional fallback
+- [numaperf](https://github.com/skelf-labs/numaperf) - A Rust runtime for NUMA systems: topology discovery, RAII thread pinning, per-region memory policies (bind, preferred, interleave, local), a per-node executor with work stealing and per-node sharded data, with Tokio and Rayon examples
 - [Tesson](https://github.com/kobolog/tesson) -  A tool for NUMA-aware sharding with Docker
 - [Umpire](https://github.com/LLNL/Umpire) - An application-focused API for memory management on NUMA & GPU architectures
 - [memkind](https://memkind.github.io/memkind/) - A heap manager which enables control of memory characteristics and a partitioning of the heap between kinds of memory
